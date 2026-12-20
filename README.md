@@ -11,7 +11,7 @@ NSMQ LiveScore brings contest information, live scores, and results into one acc
 ![NSMQ LiveScore main screen](home.png.PNG)
 
 
-https://github.com
+https://github.com/user-attachments/assets/af48d6ef-713d-4a2b-85e9-20c4eeb90812
 
 ## Project Overview
 
