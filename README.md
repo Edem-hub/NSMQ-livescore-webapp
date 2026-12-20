@@ -8,7 +8,8 @@ NSMQ LiveScore brings contest information, live scores, and results into one acc
 
 **Status:** Live Netlify host is currently offline. The screenshots and demo video below were captured while the app was live.
 
-![NSMQ LiveScore main screen](home.png)
+![NSMQ LiveScore main screen](home.png.PNG)
+
 
 [Watch live demo clip (MP4)](demo.mp4)
 
